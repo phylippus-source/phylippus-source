@@ -1,6 +1,10 @@
-# Phylippus (`phylippus-source`)
+<a id="phylippus-phylippus-source"></a>
 
-**Rio de Janeiro, Brazil** · [English](#english) · [Português Brasileiro](#pt-br)
+<p align="center">
+  <img src="assets/banner_slim_light.png" alt="Phylippus — Control &amp; Automation · Embedded · DSP · Maker" width="100%" />
+</p>
+
+**Phylippus (`phylippus-source`)** · **Rio de Janeiro, Brazil** · [English](#english) · [Português Brasileiro](#pt-br)
 
 ---
 
